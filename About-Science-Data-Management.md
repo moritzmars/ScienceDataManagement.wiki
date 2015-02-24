@@ -4,4 +4,4 @@ The architecture of the application is based on a modul structure and can easily
 
 Due to the use of Groovy Code you can change connectors and export moduls without recompiling the application. 
 
-If you want to know who to use the application, please have a short look into the [User Guid] (User Guide) section. 
+If you want to know who to use the application, please have a short look into the [User Guide] (User Guide) section. 
