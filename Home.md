@@ -6,7 +6,7 @@ This Wiki is itendented to be a documentation for developers and users.
 
 # Navigation
 
-[About ScienceDataManagement] (About ScienceDataManagement)
+[About Science Data Management] (About Science Data Management)
 [Deployment Guide] (Deployment Guide)
 [User Guide] (User Guide)
 [Technical Documentation] (Technical Documentation)
