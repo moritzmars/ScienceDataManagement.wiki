@@ -1,13 +1,12 @@
+Science Data Management is a web application and should be used by an Internet Browser (Google Chrome, Mozilla Firefox, Internet Explorer, ...)
 
-"ScienceDataManagement" ist eine Anwendung, welche die Möglichkeit bietet, Suchanfragen gegen verschiedene wissenschaftliche Datenbanken auszuführen und die Ergebnisse lokal zu speichern. Die lokal gespeicherten Ergebnisse, können danach ausgewertet oder in verschiedene Formate exportiert werden.
+Please open the URL on which the application is provied by your web server (Example url: http://localhost:8084/ScientificPaperManager/).
 
-Die Architektur der Anwendung basiert auf einer Modulstrucktur und ist dadurch jederzeit auf neue Datenbanken oder Exportformate erweiterbar. 
-
-D
+After the application is loaded, you can navigate through the different functions by clicking on one of the following tabs. 
 
 ![Overview Tabs](https://cloud.githubusercontent.com/assets/4331201/6356064/24246e96-bc5b-11e4-9f76-adee3ebad4bc.PNG)
 
-Sie können eine kurze Anleitung unter jeden der folgenden Punkte finden. 
+Each tab inherited a unique function, which is described in its own section. Please click on one of the following links to get further informations. 
 
 * [Search](Search)
 * [Search Definition](Search Definition)
