@@ -13,14 +13,14 @@ Inside the search tab you can execute defined search queries. If you have not de
 1. Please select a search query.  After you have select a search definition, the application loads all associated system instances and all data from the last crawl. 
 ![2015-02-24 23_11_24-facelet title](https://cloud.githubusercontent.com/assets/4331201/6360483/8e051788-bc7a-11e4-858b-a352e4923d04.png)
 
-* Total Items: All items, which are found by the search definition query. 
-* Crawled Items: Items which are parsed and managed by the connector. 
-* New Items Found: Items, which did not exists on the the local database. The connector will safe these items. 
-* Local Items: Items, which are already safed to the local database. The connector will skip these items. 
-* Query: Executed query
-* Request Url: URL of the web service.
-* Start time: Start time of the crawl. 
-* Finished time: Finished time of the crawl. 
-* System instance name: Name of the system instance, to which the execution info belongs. 
-* Search state: Display the state of the crawl. In case of an error the state is "Failure" otherwise it is Success. 
-* Message: Empty on search state "Success". On search state "Failure" the exception stack trace is displayed. 
+* **Total Items:** All items, which are found by the search definition query. 
+* **Crawled Items:** Items which are parsed and managed by the connector. 
+* **New Items Found:** Items, which did not exists on the the local database. The connector will safe these items. 
+* **Local Items:** Items, which are already safed to the local database. The connector will skip these items. 
+* **Query:** Executed query
+* **Request Url:** URL of the web service.
+* **Start time:** Start time of the crawl. 
+* **Finished time:** Finished time of the crawl. 
+* **System instance name:** Name of the system instance, to which the execution info belongs. 
+* **Search state:** Display the state of the crawl. In case of an error the state is "Failure" otherwise it is Success. 
+* **Message:** Empty on search state "Success". On search state "Failure" the exception stack trace is displayed. 
