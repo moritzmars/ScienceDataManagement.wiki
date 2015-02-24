@@ -3,11 +3,11 @@ Die Anwendung basiert auf einer Modulstrucktur und ist dadurch jederzeit auf neu
 
 Die Hauptfunktionen sind in 8 Abschnitte unterteilt. Sie können eine kurze Anleitung unter jeden der folgenden Punkte finden. 
 
-* [Search](url)
-* [Search Definition](url)
-* [Search History](url)
-* [Search Analytics Management](url)
-* [System Instance Management](url)
-* [Data Export Management](url)
-* [Logging Management](url)
-* [Settings](url)
+* [Search](Search)
+* [Search Definition](Search Definition)
+* [Search History](Search History)
+* [Search Analytics Management](Search Analytics Management)
+* [System Instance Management](System Instance Management)
+* [Data Export Management](Data Export Management)
+* [Logging Management](Logging Management)
+* [Settings](Settings)
