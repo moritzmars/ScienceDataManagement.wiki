@@ -44,3 +44,9 @@ Inside the search tab you can execute defined search queries. If you have not de
 * **_Affiliates Names:_** Affiliates of the paper. 
 * **_Affiliates Countries:_** Affiliates countries of the paper. 
 * **_Saved on local db:_** Date on which the paper was saved to local db.
+
+### Export last search result
+
+
+1. Please select an export modul and click afterwards on Export. 
+![2015-02-24 23_51_31-facelet title](https://cloud.githubusercontent.com/assets/4331201/6361174/216d7ac4-bc80-11e4-83f1-f99c65578523.png)
