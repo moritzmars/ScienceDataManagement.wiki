@@ -50,3 +50,5 @@ Inside the search tab you can execute defined search queries. If you have not de
 
 1. Please select an export modul and click afterwards on Export. 
 ![2015-02-24 23_51_31-facelet title](https://cloud.githubusercontent.com/assets/4331201/6361174/216d7ac4-bc80-11e4-83f1-f99c65578523.png)
+2. Afterwards your browser will download the file. 
+![2015-02-24 23_52_14-facelet title](https://cloud.githubusercontent.com/assets/4331201/6361185/3d25b952-bc80-11e4-9174-56400e86bd67.png)
