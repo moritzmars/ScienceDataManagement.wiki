@@ -6,8 +6,4 @@ Inside the search tab you can execute defined search queries. If you have not de
 
 ![2015-02-24 20_56_40-facelet title](https://cloud.githubusercontent.com/assets/4331201/6357858/b78aba80-bc67-11e4-82b4-f6544d356aeb.png)
 
-2. After you have select a search query you can start the crawl by clicking on
-
-
-
-Wählen Sie eine Suchanfrage aus, zu welcher es schon Ergebnisse gibt, so werden diese Ergebnisse angezeigt. Sie können aber jederzeit einen neuen Crawl ausführen. 
+2. After you have select a search query you can start the crawl by clicking on the "Start Search" button. 
