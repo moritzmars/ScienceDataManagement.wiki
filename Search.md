@@ -1,6 +1,6 @@
 Inside the search tab you can execute defined search queries. If you have not defined a search query, please define one at the [Search Definition](Search Definition) section. 
 
-# Run a search query
+### Run a search query
 
 1. Please select a search query.  After you have select a search definition, the application loads all associated system instances and in case you have already crawled with this search definiton, all last results. 
 
