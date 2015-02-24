@@ -26,3 +26,21 @@ Inside the search tab you can execute defined search queries. If you have not de
 * **_System instance name:_** Name of the system instance, to which the execution info belongs. 
 * **_Search state:_** Display the state of the crawl. In case of an error the state is "Failure" otherwise it is Success. 
 * **_Message:_** Empty on search state "Success". On search state "Failure" the exception stack trace is displayed. 
+
+**Data:**
+
+* **_ID:_** Internal ID of the paper. 
+* **_Title:_** Title of the paper. 
+* **_DOI:_** Document Identifier of the paper. 
+* **_Url 1:_** URL to the paper. URL is set by the connector. 
+* **_Abstract text:_** Abstract of the paper. 
+* **_Publication name:_** 
+* **_Issue name:_** Name of the issue on which the paperwas published. 
+* **_Publish date:_** Date on which the paperwas published.
+* **_Volume:_** Volume of the paper. 
+* **_Start Page:_** Start page of the paper. 
+* **_Issue identifier:_** Identifier of the issue. 
+* **_Authors:_** Authors of the paper. 
+* **_Affiliates Names:_** Affiliates of the paper. 
+* **_Affiliates Countries:_** Affiliates countries of the paper. 
+* **_Saved on local db:_** Date on which the paper was saved to local db.
