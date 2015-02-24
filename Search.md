@@ -15,7 +15,7 @@ Inside the search tab you can execute defined search queries. If you have not de
 
 **Overview system instances:**
 
-* **_Total Items:v** All items, which are found by the search definition query. 
+* **_Total Items:_** All items, which are found by the search definition query. 
 * **_Crawled Items:_** Items which are parsed and managed by the connector. 
 * **_New Items Found:_** Items, which did not exists on the the local database. The connector will safe these items. 
 * **_Local Items:_** Items, which are already safed to the local database. The connector will skip these items. 
