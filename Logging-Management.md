@@ -6,4 +6,4 @@ Inside the Logging Management section your are able to see all the logging infor
 * ERROR:
 * FATAL: This is the highest level of an log entry. A FATAL log message is often caused by an excepton inside the application.  
 
-You can manage to which level the messages should be logged by setting the application monitoring level inside the [Setting](Setting) section. 
+You can manage to which level the messages should be logged by setting the application monitoring level inside the [Settings](Settings) section. 
