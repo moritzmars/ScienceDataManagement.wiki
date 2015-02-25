@@ -1,4 +1,4 @@
-Science Data Management is a web application and is used by an Internet Browser (Google Chrome, Mozilla Firefox, Internet Explorer, ...)
+Science Data Management is a web application and viewed by the use of an Internet Browser (Google Chrome, Mozilla Firefox, Internet Explorer, ...)
 
 Please open the URL on which the application is provided by your web server (Example url: http://localhost:8084/ScientificPaperManager/). 
 In case you have not installed the application yet, please see the [Deployment Guide] (Deployment Guide) section.
