@@ -33,4 +33,17 @@ Inside the search definition you can define new search definition, edit or delet
 
 1. Please select a already defined search query. All executed search definition will be loaded and displayed. 
 ![2015-02-26 11_45_40-facelet title](https://cloud.githubusercontent.com/assets/4331201/6390482/0a673882-bdad-11e4-9bf7-721d5daf9806.png)
-1. Please select a already defined search query. All executed search definition will be loaded and displayed. 
+* **_Search Term and Operation:_** The search term and operation of the search definition. 
+**Overview system instances:**
+
+* **_Total Items:_** All items, which are found by the search definition query. 
+* **_Crawled Items:_** Items which are parsed and managed by the connector. 
+* **_New Items Found:_** Items, which did not exists on the the local database. The connector will safe these items. 
+* **_Local Items:_** Items, which are already safed to the local database. The connector will skip these items. 
+* **_Query:_** Executed query
+* **_Request Url:_** URL of the web service.
+* **_Start time:_** Start time of the crawl. 
+* **_Finished time:_** Finished time of the crawl. 
+* **_System instance name:_** Name of the system instance, to which the execution info belongs. 
+* **_Search state:_** Display the state of the crawl. In case of an error the state is "Failure" otherwise it is Success. 
+* **_Message:_** Empty on search state "Success". On search state "Failure" the exception stack trace is displayed. 
