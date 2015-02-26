@@ -1,4 +1,4 @@
-The search analytics management allows you to analyse executed search queries and the results of them. You can define new analytics queries, update or delete existings ones. You can easily export the result of an search analytic. 
+The search analytics management allows you to analyse executed search queries. You can define new analytics queries, update or delete existings ones. You can easily export the analytiv results.
 
 ### Define new search anayltic
 
