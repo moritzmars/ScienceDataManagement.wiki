@@ -9,7 +9,7 @@ Example Connection String:
 
 * Application Monitoring Level: 
 
-   * OFF    
-   * FATAL
-   * DEBUG
+   * OFF: The logging is disabled. This option is not recommended.     
+   * FATAL: Only FATAL and ERROR Message will be logged. This setting is recommended for production evironments.
+   * DEBUG: All informations are logged. This setting is recommended for debugging evironments. 
 
