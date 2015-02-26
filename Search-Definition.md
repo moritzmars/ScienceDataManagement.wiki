@@ -33,6 +33,7 @@ Inside the search definition you can define new search definition, edit or delet
 
 1. Please select a already defined search query. All executed search definition will be loaded and displayed. 
 ![2015-02-26 11_45_40-facelet title](https://cloud.githubusercontent.com/assets/4331201/6390482/0a673882-bdad-11e4-9bf7-721d5daf9806.png)
+
 * **_Search Term and Operation:_** The search term and operation of the search definition. 
 **Overview system instances:**
 
