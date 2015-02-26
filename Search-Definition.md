@@ -28,3 +28,9 @@ Inside the search definition you can define new search definition, edit or delet
 
 1. Please select a already defined search query and click afterwards on Delete Search Definitions. The search definition will now be deleted. Attention: The deletion will immedidately executed without any approval. 
 ![2015-02-26 11_43_28-facelet title](https://cloud.githubusercontent.com/assets/4331201/6390442/bed70a14-bdac-11e4-99b1-986829a55f71.png)
+
+### View search definition stats
+
+1. Please select a already defined search query. All executed search definition will be loaded and displayed. 
+![2015-02-26 11_45_40-facelet title](https://cloud.githubusercontent.com/assets/4331201/6390482/0a673882-bdad-11e4-9bf7-721d5daf9806.png)
+1. Please select a already defined search query. All executed search definition will be loaded and displayed. 
