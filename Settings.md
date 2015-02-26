@@ -9,3 +9,7 @@ Example Connection String:
 
 * Application Monitoring Level: 
 
+   * OFF    
+   * FATAL
+   * DEBUG
+
