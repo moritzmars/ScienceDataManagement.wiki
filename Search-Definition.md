@@ -23,3 +23,8 @@ Inside the search definition you can define new search definition, edit or delet
 * Search query: Define a search query. You can add search terms (example: cancer) by clicking on add. Concatenate the terms with operations. Delete existing search terms by clicking on delete. 
 ![2015-02-26 11_24_00-mozilla firefox](https://cloud.githubusercontent.com/assets/4331201/6390132/ff0d60d6-bda9-11e4-955f-ba5bfafa18c8.png)
 3. Click on save to save the changes. 
+
+### Delete existing search definition
+
+1. Please select a already defined search query and click afterwards on Delete Search Definitions. The search definition will now be deleted. Attention: The deletion will immedidately executed without any approval. 
+![2015-02-26 11_43_28-facelet title](https://cloud.githubusercontent.com/assets/4331201/6390442/bed70a14-bdac-11e4-99b1-986829a55f71.png)
