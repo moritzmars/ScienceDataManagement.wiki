@@ -13,3 +13,8 @@ Example analytic:
 
 `SELECT Count(*) As PublishCount, GivenName, SurName FROM sciencedatamanagement.scientific_paper_meta_information as A  inner join scientific_paper_meta_information_authors B on A.ID= B.Scientific_Paper_Meta_Information_ID inner join search_definiton_execution C on C.ID= A.Search_Definiton_Execution_ID inner join search_definition_execution_run D on D.ID= C.search_definition_execution_run_ID  where C.search_definition_execution_run_ID = %s Group By(SurName) order by PublishCount DESC;`
 
+
+### Edit existing search anayltic
+
+2. Select a search analytic and click on Edit Search Analytic.
+![2015-02-27 11_14_32-facelet title](https://cloud.githubusercontent.com/assets/4331201/6410722/de8f793e-be71-11e4-88bb-aad9bc860086.png)
