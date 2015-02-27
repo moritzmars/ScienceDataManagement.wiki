@@ -2,4 +2,14 @@ The search analytics management allows you to analyse executed search queries. Y
 
 ### Define new search anayltic
 
-1. Click on the button "New Search Definition". The new search definition interface will open. 
+1. Click on the button "New Search Analytic". The new search analytiv interface will open.
+![2015-02-27 11_01_56-mozilla firefox](https://cloud.githubusercontent.com/assets/4331201/6410506/3389ec50-be70-11e4-9953-8029f0a61c72.png)
+1. Please define a new search analytiv: 
+
+* **_Name:_** Name of the search analytic. 
+* **_Query:_** Query of the search analytic. You can query all databases of the application. For more information about the internal structure please hava a look at the ????????????? section. 
+
+Example analytic: 
+
+`SELECT Count(*) As PublishCount, GivenName, SurName FROM sciencedatamanagement.scientific_paper_meta_information as A  inner join scientific_paper_meta_information_authors B on A.ID= B.Scientific_Paper_Meta_Information_ID inner join search_definiton_execution C on C.ID= A.Search_Definiton_Execution_ID inner join search_definition_execution_run D on D.ID= C.search_definition_execution_run_ID  where C.search_definition_execution_run_ID = %s Group By(SurName) order by PublishCount DESC;`
+
