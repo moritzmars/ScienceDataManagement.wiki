@@ -19,3 +19,13 @@ public class ElsevierScienceDirectConnectorBufferAbstract implements ICloudPaper
     public SearchDefinitonExecution getCloudPapers(SearchDefinition searchDefiniton) throws Exception 
 ...
 '
+### Edit new system instance. 
+
+2. Select a defined definition and click on Edit Search Definition. 
+![2015-02-27 11_45_33-facelet title](https://cloud.githubusercontent.com/assets/4331201/6411154/2bcc5c4a-be76-11e4-996a-91942eef15ba.png)
+2. You can now change the search definition. Click on safe to safe your changes. 
+![2015-02-27 11_46_10-mozilla firefox](https://cloud.githubusercontent.com/assets/4331201/6411193/7aaea9c6-be76-11e4-81dc-1c01a013f42a.png)
+* **_Name:_** Name of the system instance. 
+* **_Groovy Code:_** Groovy Code of the system instance. The code must implement the ICloudPaperConnector interace. 
+
+
