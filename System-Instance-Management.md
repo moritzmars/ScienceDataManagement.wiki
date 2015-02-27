@@ -12,10 +12,6 @@ Define, edit or delete system instances inside the system instance management ta
 Example code (only fist part): 
 '
 ...
-import org.jdom2.Document;
-import org.jdom2.Element;
-import org.jdom2.Namespace;
-import org.jdom2.input.SAXBuilder;
 
 public class ElsevierScienceDirectConnectorBufferAbstract implements ICloudPaperConnector {
 
