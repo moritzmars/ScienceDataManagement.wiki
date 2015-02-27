@@ -19,6 +19,7 @@ Example analytic:
 2. Select a search analytic and click on Edit Search Analytic.
 ![2015-02-27 11_14_32-facelet title](https://cloud.githubusercontent.com/assets/4331201/6410722/de8f793e-be71-11e4-88bb-aad9bc860086.png)
 2. The search analytiv informations will be loaded. You can now change the definition. 
+![2015-02-27 11_16_38-mozilla firefox](https://cloud.githubusercontent.com/assets/4331201/6410748/2402266a-be72-11e4-9511-5ff6106fba48.png)
 * **_Name:_** Name of the search analytic. 
 * **_Query:_** Query of the search analytic. You can query all databases of the application. For more information about the internal structure please hava a look at the ????????????? section. 
 2. To save the changes please click on save. 
