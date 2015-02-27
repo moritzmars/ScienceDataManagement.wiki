@@ -27,5 +27,9 @@ public class ElsevierScienceDirectConnectorBufferAbstract implements ICloudPaper
 ![2015-02-27 11_46_10-mozilla firefox](https://cloud.githubusercontent.com/assets/4331201/6411193/7aaea9c6-be76-11e4-81dc-1c01a013f42a.png)
 * **_Name:_** Name of the system instance. 
 * **_Groovy Code:_** Groovy Code of the system instance. The code must implement the ICloudPaperConnector interace. 
+### Delete system instance. 
+
+3. Select the system instance, which you want to delete and click Delete System Instance. The system instane will immediately be deleted. Attention: The deletion will immedidately executed without any approval dialog. 
+![2015-02-27 15_06_29-facelet title](https://cloud.githubusercontent.com/assets/4331201/6413678/50dd235e-be92-11e4-8de5-a80be0a2cdf9.png)
 
 
