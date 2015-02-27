@@ -39,4 +39,10 @@ ScientificPaperManager.war: Creates the web application.
 * Open the application and navigate to Settings. 
 * Enter a connection string to your "My SQL Server" and click afterwards on save. Example connection string:
  
-`jdbc:mysql://[MY SQL SERVER NAME]:3306/ sciencedatamanagement?user=scndatamgr&password=password`
+`jdbc:mysql://[MY SQL SERVER NAME]:[MY SQL SERVER PORT]/ sciencedatamanagement?user=scndatamgr&password=password`
+
+
+MY SQL SERVER: DNS or IP address of your „My SQL Server“
+MY SQL SERVER PORT: Port of the „My SQL Server“
+sciencepapermagement: Name of the database
+user=scndatamgr&password=password: Username and password of a user with accesss rights to the sciencepapermagement database. 
