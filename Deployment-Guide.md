@@ -16,7 +16,7 @@ The extractes file contains the following files:
 (1) CreateData.sql: Creates the data. 
 ScientificPaperManager.war: Creates the web application. 
 
-**1. Database** 
+**2. Database** 
 
 
 * Execute the script „(0) CreateStructure.sql“ on your database server. The script creates a schema with the name „sciencedatamanagement“ and all required tables. 
