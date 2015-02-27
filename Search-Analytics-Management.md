@@ -23,3 +23,5 @@ Example analytic:
 * **_Name:_** Name of the search analytic. 
 * **_Query:_** Query of the search analytic. You can query all databases of the application. For more information about the internal structure please hava a look at the ????????????? section. 
 2. To save the changes please click on save. 
+### Delete a search analytic. 
+3. Please select a search anayltic and click on Delete Search Analytiv. 
