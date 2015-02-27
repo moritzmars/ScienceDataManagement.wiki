@@ -26,3 +26,8 @@ Example analytic:
 
 ### Delete a search analytic. 
 3. Please select a already defined search analytic and click afterwards on Delete Search Analytic. The search analytic will now be deleted. Attention: The deletion will immedidately executed without any approval. 
+
+### Execute analytic. 
+
+1. Please select a search definition. 
+![2015-02-27 11_21_39-facelet title](https://cloud.githubusercontent.com/assets/4331201/6410834/d5817b48-be72-11e4-9de5-cf5d71bbc38d.png)
