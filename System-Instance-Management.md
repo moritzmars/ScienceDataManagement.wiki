@@ -11,13 +11,11 @@ Define, edit or delete system instances inside the system instance management ta
 * **_Groovy Code:_** Groovy Code of the system instance. The code must implement the ICloudPaperConnector interace. 
 Example code (only fist part): 
 
-'...
-
+'
+...
 public class ElsevierScienceDirectConnectorBufferAbstract implements ICloudPaperConnector 
-
 ...
     @Override
     public SearchDefinitonExecution getCloudPapers(SearchDefinition searchDefiniton) throws Exception 
-
 ...
 '
