@@ -26,3 +26,17 @@ ScientificPaperManager.war: Creates the web application.
 * Execute the script (1) CreateData.sql“ on your database server. The script creates the required data. 
 
 * Please check after the execution, whether there is a error message in your sql console and whether the  „sciencedatamanagement“ database is successfully created. 
+
+**3. Web application**
+
+* Open the App Management of your web application server (Tomcat Root-> Manager App). 
+* Select in the section „War file to deploy“ the file „ScientificPaperManager.war“ from the extracted installation package and click afterwards on deploy. 
+* Check whether the application „SciencePaperManager“ is listed. 
+* Open the application with a double click on the name. 
+
+**4. Application configuration**
+
+* Open the application and navigate to Settings. 
+* Enter a connection string to your "My SQL Server" and click afterwards on save. Example connection string:
+ 
+'jdbc:mysql://[MY SQL SERVER NAME]:3306/ sciencedatamanagement?user=scndatamgr&password=password'
