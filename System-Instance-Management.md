@@ -12,11 +12,16 @@ Define, edit or delete system instances inside the system instance management ta
 Example code (only fist part): 
 
 '...
+
+
 public class ElsevierScienceDirectConnectorBufferAbstract implements ICloudPaperConnector 
+
 private ApplicationConfiguration applicationConfiguration;
+
     public ElsevierScienceDirectConnectorBufferAbstract(ApplicationConfiguration applicationConfiguration) 
         this.applicationConfiguration = applicationConfiguration;
         int progress = 0;
+
     int itemTreshhold = 50;
 
     @Override
