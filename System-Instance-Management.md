@@ -13,21 +13,11 @@ Example code (only fist part):
 
 '...
 
-
 public class ElsevierScienceDirectConnectorBufferAbstract implements ICloudPaperConnector 
 
-private ApplicationConfiguration applicationConfiguration;
-
-    public ElsevierScienceDirectConnectorBufferAbstract(ApplicationConfiguration applicationConfiguration) 
-        this.applicationConfiguration = applicationConfiguration;
-        int progress = 0;
-
-    int itemTreshhold = 50;
-
+...
     @Override
     public SearchDefinitonExecution getCloudPapers(SearchDefinition searchDefiniton) throws Exception 
-        //IMappingDefinitonManager mappingDefinitonManager = new MappingDefinitonManager(); 
-        //List<MappingDefinition> mappingDefinitons = mappingDefinitonManager.getMappingDefinitons(""); 
-        SearchDefinitonExecution searchDefinitonExecution = new SearchDefinitonExecution();
+
 ...
 '
