@@ -22,6 +22,7 @@ Example analytic:
 ![2015-02-27 11_16_38-mozilla firefox](https://cloud.githubusercontent.com/assets/4331201/6410748/2402266a-be72-11e4-9511-5ff6106fba48.png)
 * **_Name:_** Name of the search analytic. 
 * **_Query:_** Query of the search analytic. You can query all databases of the application. For more information about the internal structure please hava a look at the ????????????? section. 
-2. To save the changes please click on save. 
+2. To save the changes please click on save.
+
 ### Delete a search analytic. 
 3. Please select a already defined search analytic and click afterwards on Delete Search Analytic. The search analytic will now be deleted. Attention: The deletion will immedidately executed without any approval. 
