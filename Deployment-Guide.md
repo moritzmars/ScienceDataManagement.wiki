@@ -46,3 +46,14 @@ MY SQL SERVER: DNS or IP address of your „My SQL Server“
 MY SQL SERVER PORT: Port of the „My SQL Server“
 sciencepapermagement: Name of the database
 user=scndatamgr&password=password: Username and password of a user with accesss rights to the sciencepapermagement database. 
+
+**5. Basic function test**
+
+* Open the application and navigate to the search section. You should see two entries. 
+* If you do not see the entries, please restart you Browser and check the SQL connection string. 
+
+* Select „Test query 1“ and click on „Start search“. The application will start crawling. Please monitor the progress an the progress bar. 
+
+* After the crawel has finished, please reselect the „Test query 1“. The application will display the search results. 
+
+The application is now succesfully installed and can be used. 
