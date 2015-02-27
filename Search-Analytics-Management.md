@@ -24,4 +24,4 @@ Example analytic:
 * **_Query:_** Query of the search analytic. You can query all databases of the application. For more information about the internal structure please hava a look at the ????????????? section. 
 2. To save the changes please click on save. 
 ### Delete a search analytic. 
-3. Please select a search anayltic and click on Delete Search Analytiv. 
+3. Please select a already defined search analytic and click afterwards on Delete Search Analytic. The search analytic will now be deleted. Attention: The deletion will immedidately executed without any approval. 
