@@ -29,5 +29,9 @@ Example analytic:
 
 ### Execute analytic. 
 
-1. Please select a search definition. 
+4. Please select a search definition. 
 ![2015-02-27 11_21_39-facelet title](https://cloud.githubusercontent.com/assets/4331201/6410834/d5817b48-be72-11e4-9de5-cf5d71bbc38d.png)
+4. Please select a search definition execution. 
+![2015-02-27 11_22_39-facelet title](https://cloud.githubusercontent.com/assets/4331201/6410853/fc01cf7a-be72-11e4-98ab-52f6660c3549.png)
+4. Please select a search analytic. 
+![2015-02-27 11_23_43-facelet title](https://cloud.githubusercontent.com/assets/4331201/6410870/1ff1129c-be73-11e4-8914-af8fdcd4a50a.png)
