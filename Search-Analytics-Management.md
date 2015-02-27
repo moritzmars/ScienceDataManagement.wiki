@@ -35,3 +35,6 @@ Example analytic:
 ![2015-02-27 11_22_39-facelet title](https://cloud.githubusercontent.com/assets/4331201/6410853/fc01cf7a-be72-11e4-98ab-52f6660c3549.png)
 4. Please select a search analytic. 
 ![2015-02-27 11_23_43-facelet title](https://cloud.githubusercontent.com/assets/4331201/6410870/1ff1129c-be73-11e4-8914-af8fdcd4a50a.png)
+4. After the selection the results of the analytic will be loaded. 
+![2015-02-27 11_25_07-facelet title](https://cloud.githubusercontent.com/assets/4331201/6410902/513481fe-be73-11e4-8b92-822372697289.png)
+ 
