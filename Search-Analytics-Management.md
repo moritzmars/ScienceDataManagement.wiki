@@ -38,7 +38,7 @@ Example analytic:
 4. After the selection the results of the analytic will be loaded. 
 ![2015-02-27 11_25_07-facelet title](https://cloud.githubusercontent.com/assets/4331201/6410902/513481fe-be73-11e4-8b92-822372697289.png)
 
-### Expart a search analytic. 
+### Export a search analytic. 
 
 5. Please execute a search analytiv. The analytics result will be loaded. 
 5. You can now export by selecting an export modul and click on Export. 
