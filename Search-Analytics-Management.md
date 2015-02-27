@@ -27,7 +27,7 @@ Example analytic:
 ### Delete a search analytic. 
 3. Please select a already defined search analytic and click afterwards on Delete Search Analytic. The search analytic will now be deleted. Attention: The deletion will immedidately executed without any approval. 
 
-### Execute analytic. 
+### Execute search analytic. 
 
 4. Please select a search definition. 
 ![2015-02-27 11_21_39-facelet title](https://cloud.githubusercontent.com/assets/4331201/6410834/d5817b48-be72-11e4-9de5-cf5d71bbc38d.png)
@@ -37,4 +37,9 @@ Example analytic:
 ![2015-02-27 11_23_43-facelet title](https://cloud.githubusercontent.com/assets/4331201/6410870/1ff1129c-be73-11e4-8914-af8fdcd4a50a.png)
 4. After the selection the results of the analytic will be loaded. 
 ![2015-02-27 11_25_07-facelet title](https://cloud.githubusercontent.com/assets/4331201/6410902/513481fe-be73-11e4-8b92-822372697289.png)
- 
+
+### Expart a search analytic. 
+
+5. Please execute a search analytiv. The analytics result will be loaded. 
+5. You can now export by selecting an export modul and click on Export. 
+![2015-02-27 11_26_36-facelet title](https://cloud.githubusercontent.com/assets/4331201/6410912/85d9db0c-be73-11e4-8292-a55f48f0dfe2.png)
