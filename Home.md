@@ -2,7 +2,7 @@
 
 Hello and welcome to the Wiki of **Science Data Management**. Science Data Management is a software, which was developed during my Master Thesis at the Fern-University Hagen in cooperation with the Frauenhofer Institut. 
 
-The master thesis can be found here [Master Thesis](https://drive.google.com/file/d/0B7DGW5k5hXfkZm5kZlFFZ3ZCUms/view?usp=sharin)g
+The master thesis can be found [here](https://drive.google.com/file/d/0B7DGW5k5hXfkZm5kZlFFZ3ZCUms/view?usp=sharin)
 
 This Wiki is itendented to be a documentation for developers and users. 
 
