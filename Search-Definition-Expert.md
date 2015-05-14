@@ -4,7 +4,7 @@ An expert query can be defined inside the "Create Search Definition" site tab on
 
 ![2015-05-14 12_29_33-mozilla firefox](https://cloud.githubusercontent.com/assets/4331201/7630294/02bff65e-fa35-11e4-8fb4-6c21191973f2.png)
 
-Because each database has his own field definition, a mapping between the fields is necessary. Thefore the application supports so called the "Meta Search Fields" feature. The defined "Meta Search Fields" will be replaced during the execution of query against the system specific field names. 
+Because each database has his own field definition, a mapping between the fields is necessary. Thefore the application supports the so called the "Meta Search Fields" feature. The defined "Meta Search Fields" will be replaced during the execution of query against the system specific field names. 
 
 The "Meta Search Fields" are defined inside the Meta Field Definition site. This site can be opened by clicking on "Meta Field Definition" inside the "Connector Management" tab. 
 
