@@ -1,4 +1,4 @@
-The application allows you to define expert searche ptofils. With an expert search you are able to define complex queries. 
+The application allows you to define expert searche profils. Within an expert search, you are able to define complex queries. 
 
 An expert query can be defined inside the "Create Search Definition" site tab on the "Expert Search Query" field textbox: 
 
