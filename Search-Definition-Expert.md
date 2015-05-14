@@ -1,6 +1,6 @@
 The application allows you to define expert searches. With an expert search you are able to define complex queries. 
 
-An expert query can be defined inside the "Search Definition" web site on the "Expert Search Query" field textbox: 
+An expert query can be defined inside the "Create Search Definition" site tab on the "Expert Search Query" field textbox: 
 
 ![2015-05-14 12_29_33-mozilla firefox](https://cloud.githubusercontent.com/assets/4331201/7630294/02bff65e-fa35-11e4-8fb4-6c21191973f2.png)
 
