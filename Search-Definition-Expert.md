@@ -14,5 +14,5 @@ On this site you can define new "Meta Fields". Therefore just enter the new meta
 
 ![2015-05-14 12_39_44-mozilla firefox](https://cloud.githubusercontent.com/assets/4331201/7630455/678b4aec-fa36-11e4-8459-4158b6312ed3.png)
 
-After you have defined a "Meta Field" you can now assign the "Meta Field" with a specific field name for each connector. 
+After you have defined a "Meta Field" you can now assign the "Meta Field" with a specific field name for each connector. Therefore return to the connector site and select a connector. Afterwards click on edit. 
 
